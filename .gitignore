@@ -1,0 +1,27 @@
+# Local IDE settings and build products
+.vs/
+.vscode/
+.idea/
+.arduinoIDE/
+build/
+out/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+*.d
+*.log
+.DS_Store
+Thumbs.db
+
+# Local configuration and device material
+.env
+.env.*
+secrets.h
+arduino_secrets.h
+*.pem
+*.key
+*.sk
+*.pk
